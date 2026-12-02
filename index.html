@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <!-- No maximum-scale / user-scalable=no: text must stay zoomable (WCAG 1.4.4). The camera stage blocks pinch itself (src/ui/app.ts). -->
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b0b10" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="description" content="KorAI — виртуальная примерка очков онлайн в реальном времени: включите камеру, крутите головой и выбирайте оправу, которая вам подходит." />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="KorAI" />
+    <link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <!-- Face tracking files (≈ 7 MB with brotli): start at once, but behind the app bundle so the welcome screen paints first.
+         src/core/tracker.ts fetches exactly these URLs (same credentials mode), so the preloaded responses are reused. -->
+    <link rel="preload" href="./models/face_landmarker.task" as="fetch" crossorigin fetchpriority="low" />
+    <link rel="preload" href="./mediapipe/vision_wasm_internal.wasm" as="fetch" crossorigin fetchpriority="low" />
+    <link rel="preload" href="./mediapipe/vision_wasm_internal.js" as="script" crossorigin fetchpriority="low" />
+    <title>KorAI — примерка очков онлайн</title>
+    <!-- Link previews in WhatsApp / Telegram / Instagram. Crawlers want absolute URLs: scripts/og-url.mjs (run after the build
+         by netlify.toml / vercel.json, or `SITE_URL=https://shop.kz/ npm run og-url`) rewrites the image path and adds og:url. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="KorAI" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="kk_KZ" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:title" content="Примерка очков онлайн — KorAI" />
+    <meta property="og:description" content="Включите камеру и примерьте оправы в 3D прямо в браузере. Подберём форму и размер, заказ — в WhatsApp." />
+    <meta property="og:image" content="icons/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Очки и надпись «Примерка очков онлайн»" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Примерка очков онлайн — KorAI" />
+    <meta name="twitter:description" content="Включите камеру и примерьте оправы в 3D прямо в браузере. Заказ — в WhatsApp." />
+    <meta name="twitter:image" content="icons/og-image.png" />
+    <style>html,body{color:#f4f4f8;overscroll-behavior:none;background:#0b0b10;height:100%;margin:0}#app{position:fixed;top:0;bottom:0;left:0;right:0}.boot{text-align:center;box-sizing:border-box;color:#9a9ab0;place-items:center;padding:0 24px;font:500 15px system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;display:grid;position:fixed;top:0;bottom:0;left:0;right:0}</style>
+    <script type="module" crossorigin src="./assets/main-BPaG7Mfh.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/defineProperty-Dh_H4_pV.js">
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
+    <link rel="modulepreload" crossorigin href="./assets/preload-helper-c35zNk3E.js">
+    <link rel="modulepreload" crossorigin href="./assets/factory-Be6yNQL5.js">
+    <link rel="modulepreload" crossorigin href="./assets/specularAA-DWF9OfMj.js">
+    <link rel="modulepreload" crossorigin href="./assets/engine-BUObQyKY.js">
+    <link rel="modulepreload" crossorigin href="./assets/glb-lE4ibiOS.js">
+    <link rel="modulepreload" crossorigin href="./assets/thumbnails-BQxBo-X7.js">
+    <link rel="modulepreload" crossorigin href="./assets/catalog-DIyLIhpv.js">
+    <link rel="stylesheet" crossorigin href="./assets/main-nNoJ7W83.css">
+  </head>
+  <body>
+    <div id="app"><div class="boot">KorAI…</div></div>
+    <noscript>Для примерки очков включите JavaScript.</noscript>
+    <script>
+      /* Safety net: if the app module cannot load or run (very old browser, blocked script, network error),
+         replace the endless "KorAI…" placeholder with a readable message. main.ts sets window.__koraiBooted. */
+      (function () {
+        var shown = false;
+        function fail(text) {
+          if (shown || window.__koraiBooted) return;
+          var boot = document.querySelector('.boot');
+          if (!boot) return; // the app already replaced the placeholder
+          shown = true;
+          boot.textContent = text;
+        }
+        var UPDATE = 'Ваш браузер устарел для примерки. Обновите его (на iPhone — iOS 16.4 или новее) и откройте страницу снова.';
+        var RETRY = 'Не удалось загрузить приложение. Проверьте интернет и обновите страницу.';
+        // Face tracking (MediaPipe) ships only WebAssembly SIMD builds: Safari < 16.4 cannot run it.
+        var simd = false;
+        try {
+          simd = typeof WebAssembly === 'object' && WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11]));
+        } catch (e) { simd = false; }
+        if (!simd || !window.HTMLCanvasElement) {
+          window.__koraiUnsupported = true;
+          fail(UPDATE);
+          return;
+        }
+        // A failing <script type="module"> fires "error" on the element (does not bubble, so capture it).
+        window.addEventListener('error', function (e) {
+          var t = e.target;
+          if (t && t.tagName === 'SCRIPT') fail(navigator.onLine === false ? RETRY : UPDATE);
+        }, true);
+        // Syntax errors inside the module graph surface as a plain window error before the app has booted.
+        window.addEventListener('error', function (e) {
+          if (!e.target || e.target === window) fail(UPDATE);
+        });
+        // Modules run before "load"; if the app still has not booted by then, it never will.
+        window.addEventListener('load', function () {
+          setTimeout(function () { fail(UPDATE); }, 1500);
+        });
+      })();
+    </script>
+  </body>
+</html>

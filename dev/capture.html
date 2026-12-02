@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>KorAI — фотосессия оправы для точной 3D-копии</title>
+  <style>:root{--bg:#f3f1ee;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e2dfda;--accent:#0a7c6b;--accent-ink:#fff;--soft:#faf9f7;--warn:#b45309;--bad:#b91c1c;--ok:#15803d;--ok-bg:#dcf3e5;--warn-bg:#fdf0dc;--bad-bg:#fde3e3;--chip:#e9e6e1}*{box-sizing:border-box}[hidden]{display:none!important}html,body{background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%;margin:0;font:15px/1.45 system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}a{color:var(--accent)}header{max-width:1280px;margin:0 auto;padding:14px 16px 4px}header h1{margin:0;font-size:21px;line-height:1.25}header p{color:var(--mute);margin:6px 0 0}.nav{flex-wrap:wrap;gap:6px 14px;margin-top:6px;font-size:14px;display:flex}main{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);align-items:start;gap:12px;max-width:1280px;margin:0 auto;padding:8px 16px 64px;display:grid}@media (max-width:960px){main{grid-template-columns:minmax(0,1fr)}}.col{flex-direction:column;gap:12px;min-width:0;display:flex}.card{background:var(--card);border:1px solid var(--line);border-radius:14px;min-width:0;padding:14px}.card h2{margin:0 0 8px;font-size:17px}.card h3{margin:12px 0 6px;font-size:15px}.row{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.row+.row{margin-top:8px}.hint{color:var(--mute);font-size:13px}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}button,select,input,textarea{font:inherit;color:inherit}button,.btn{border:1px solid var(--line);cursor:pointer;min-height:44px;color:inherit;-webkit-tap-highlight-color:transparent;background:#f7f6f3;border-radius:10px;justify-content:center;align-items:center;gap:6px;padding:8px 14px;font-weight:500;text-decoration:none;display:inline-flex}button:hover,.btn:hover{background:#efede8}button.primary,.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}button.primary:hover,.btn.primary:hover{filter:brightness(1.08)}button.big,.btn.big{min-height:52px;padding:10px 18px;font-size:16px;font-weight:650}button.small,.btn.small{min-height:36px;padding:4px 10px;font-size:13px}button:disabled{opacity:.5;cursor:default}.btn input[type=file]{display:none}input[type=text],input[type=number],select{border:1px solid var(--line);background:#fff;border-radius:10px;min-width:0;min-height:44px;padding:8px 10px;font-size:16px}label.field{color:var(--mute);flex-direction:column;gap:3px;min-width:0;font-size:13px;display:flex}label.field input{color:var(--ink)}.grid2{grid-template-columns:repeat(2,minmax(0,1fr));align-items:end;gap:8px;display:grid}.grid4{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;display:grid}@media (max-width:620px){.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}.msg{margin-top:4px;font-size:13px}.badge{background:var(--chip);color:var(--mute);white-space:nowrap;border-radius:99px;padding:2px 8px;font-size:12px;font-weight:600;display:inline-block}.badge.ok{background:var(--ok-bg);color:var(--ok)}.badge.warn{background:var(--warn-bg);color:var(--warn)}.badge.bad{background:var(--bad-bg);color:var(--bad)}.tips{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:10px;display:grid}.tip{background:var(--soft);text-align:center;border-radius:12px;flex-direction:column;align-items:center;gap:4px;padding:8px;font-size:13px;display:flex}.tip svg{width:72px;height:54px}.tip b{font-size:13px}ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:3px 0}.scale-out{font-variant-numeric:tabular-nums}.bulk{border:2px dashed var(--line);background:var(--soft);border-radius:14px;flex-direction:column;gap:8px;padding:12px;display:flex}.bulk.over{border-color:var(--accent);background:#ecf7f4}.progress{color:var(--mute);min-height:18px;font-size:13px}.set{margin-top:14px}.set-head{flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;display:flex}.set-head h3{margin:0}.set-setup{color:var(--mute);margin:4px 0 8px;font-size:13px}.shots{grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;display:grid}@media (max-width:520px){.shots{grid-template-columns:minmax(0,1fr)}}.shot{border:2px solid var(--line);background:#fff;border-radius:14px;flex-direction:column;gap:6px;min-width:0;padding:8px;display:flex}.shot.has{border-color:#b9dccf}.shot.st-bad{border-color:#f1b4b4}.shot.st-warn{border-color:#f3d29e}.shot-top{grid-template-columns:64px minmax(0,1fr);align-items:start;gap:8px;display:grid}.shot-top svg.picto{background:var(--soft);border-radius:10px;width:64px;height:64px}.shot-title{flex-wrap:wrap;align-items:baseline;gap:6px;display:flex}.shot-title b{font-size:14px}.shot-hint{color:var(--mute);margin-top:2px;font-size:12.5px;line-height:1.35}.thumb{aspect-ratio:4/3;background:var(--soft);border:1px solid var(--line);border-radius:10px;justify-content:center;align-items:center;display:flex;position:relative;overflow:hidden}.thumb img{object-fit:contain;width:100%;height:100%;display:block}.thumb .spin{color:var(--mute);font-size:13px}.metrics{color:var(--mute);font-size:12.5px;line-height:1.35}.issues{margin:0;padding-left:18px;font-size:12.5px;line-height:1.35}.issues li.bad{color:var(--bad)}.issues li.warn{color:var(--warn)}.shot-btns{flex-wrap:wrap;gap:6px;display:flex}.shot-btns>*{flex:auto}.shot-btns select{flex:120px;min-height:36px;padding:4px 6px;font-size:13px}.ring{width:100%;max-width:360px;margin:0 auto;display:block}.missing{margin-top:6px;font-size:13px}.kv{font-variant-numeric:tabular-nums;grid-template-columns:max-content minmax(0,1fr);gap:2px 10px;font-size:13px;display:grid}.kv dt{color:var(--mute)}.kv dd{margin:0}.tbl{border-collapse:collapse;font-variant-numeric:tabular-nums;width:100%;margin-top:8px;font-size:12.5px}.tbl th,.tbl td{text-align:left;border-bottom:1px solid var(--line);vertical-align:top;padding:4px}.tbl th{color:var(--mute);font-weight:600}.scroll{overflow-x:auto}.cam{border-top:1px solid var(--line);margin-top:8px;padding-top:8px}.cam:first-child{border-top:0;margin-top:0;padding-top:0}.code{letter-spacing:4px;font:700 28px/1.1 ui-monospace,Cascadia Mono,Consolas,monospace}#codeIn{letter-spacing:3px;text-align:center;width:150px;font:600 22px ui-monospace,Consolas,monospace}pre.json{background:var(--soft);border-radius:10px;max-height:320px;padding:8px;font-size:11.5px;overflow:auto}details summary{cursor:pointer;color:var(--mute);align-items:center;min-height:32px;font-size:13px;display:flex}</style>
+  <script type="module" crossorigin src="../assets/capture-CLj46ECv.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/defineProperty-Dh_H4_pV.js">
+  <link rel="modulepreload" crossorigin href="../assets/size-_bvDuA6_.js">
+</head>
+<body>
+  <header>
+    <h1>Фотосессия оправы — для точной 3D-копии</h1>
+    <p>Оправа стоит на распечатанном коврике с метками, вы обходите её с телефоном. По меткам на каждом снимке точно вычисляется, где стояла камера, — потом в Blender оправа моделируется так, чтобы совпасть со всеми фото сразу.</p>
+    <nav class="nav">
+      <a href="./digitize.html">← Оцифровка по фото</a>
+      <a href="../capture/korai-mat-a4.html" target="_blank" rel="noopener">Коврик для печати</a>
+    </nav>
+  </header>
+  <main>
+    <div class="col">
+      <section class="card" id="prep">
+        <h2>1. Подготовка</h2>
+        <div class="row">
+          <a class="btn primary big" href="../capture/korai-mat-a4.html" target="_blank" rel="noopener">Открыть коврик для печати</a>
+          <a class="btn small" href="../capture/korai-mat-a4.svg" download="korai-mat-a4.svg">SVG</a>
+          <a class="btn small" href="../capture/korai-mat-a4.png" download="korai-mat-a4.png">PNG без текста</a>
+        </div>
+        <ol class="steps">
+          <li>Печать на <b>A4</b>, альбомная, поля «Нет», масштаб <b>100 %</b> («Фактический размер»), не «Вписать в страницу».</li>
+          <li>Положите лист на ровный стол (без сгибов, можно приклеить скотчем по углам).</li>
+          <li>Измерьте линейкой обе чёрные полосы «100 мм» и впишите их реальную длину:</li>
+        </ol>
+        <div class="grid2" style="margin-top:8px">
+          <label class="field">Горизонтальная полоса, мм<input id="barX" type="number" inputmode="decimal" step="0.1" min="80" max="120" value="100" /></label>
+          <label class="field">Вертикальная полоса, мм<input id="barY" type="number" inputmode="decimal" step="0.1" min="80" max="120" value="100" /></label>
+        </div>
+        <div class="msg scale-out" id="scaleMsg"></div>
+        <div class="tips" id="tips"></div>
+        <h3>Оправа</h3>
+        <div class="grid2">
+          <label class="field">Название<input id="fname" type="text" placeholder="Celine CL40235U" autocomplete="off" /></label>
+          <label class="field">Папка набора (латиница)<input id="fid" type="text" placeholder="celine-cl40235u" autocomplete="off" autocapitalize="off" spellcheck="false" /></label>
+          <label class="field">Размер на дужке<input id="fsize" type="text" placeholder="54□18-135" autocomplete="off" /></label>
+          <div class="msg" id="sizeMsg"></div>
+        </div>
+        <details style="margin-top:8px">
+          <summary>Замеры штангенциркулем (если есть), мм</summary>
+          <div class="grid4" style="margin-top:6px">
+            <label class="field">Ширина ободка<input id="mRim" type="number" inputmode="decimal" step="0.05" min="0.3" max="15" /></label>
+            <label class="field">Толщина дужки<input id="mTemple" type="number" inputmode="decimal" step="0.05" min="0.3" max="10" /></label>
+            <label class="field">Толщина переносицы<input id="mBridge" type="number" inputmode="decimal" step="0.05" min="0.3" max="15" /></label>
+            <label class="field">Длина дужки<input id="mTempleLen" type="number" inputmode="decimal" step="1" min="100" max="170" /></label>
+          </div>
+        </details>
+      </section>
+
+      <section class="card" id="shoot">
+        <h2>2. Съёмка</h2>
+        <div class="bulk" id="drop">
+          <div class="row">
+            <label class="btn primary big">Загрузить все фото сразу<input id="bulkIn" type="file" accept="image/*" multiple /></label>
+            <label class="field" style="flex:1 1 180px">Набор этих фото
+              <select id="bulkSet">
+                <option value="auto">Определить автоматически</option>
+                <option value="A">A — оправа стоит</option>
+                <option value="B">B — лежит линзами вверх</option>
+                <option value="C">C — линза на полосах</option>
+                <option value="D">D — детали без коврика</option>
+              </select>
+            </label>
+          </div>
+          <div class="hint">Или перетащите фото сюда. Снимки с ковриком сами разложатся по карточкам по углу съёмки; снимки без коврика попадут в «детали».</div>
+          <div class="progress" id="progress"></div>
+        </div>
+        <div id="sets"></div>
+        <input id="camIn" type="file" accept="image/*" capture="environment" hidden />
+        <input id="fileIn" type="file" accept="image/*" hidden />
+      </section>
+    </div>
+
+    <div class="col side">
+      <section class="card" id="coverage">
+        <h2>3. Охват</h2>
+        <div id="ring"></div>
+        <div class="missing" id="missing"></div>
+      </section>
+      <section class="card" id="calib">
+        <h2>4. Калибровка камеры</h2>
+        <div id="calibOut" class="hint">Нужно хотя бы 4 снимка с ковриком.</div>
+        <div class="row" style="margin-top:8px"><button id="recalc" class="small">Пересчитать</button></div>
+      </section>
+      <section class="card" id="save">
+        <h2>5. Сохранить набор</h2>
+        <div id="kitSummary" class="hint"></div>
+        <div id="srvLocal" hidden>
+          <div class="row" style="margin-top:8px"><button id="saveLocal" class="primary big">Сохранить в папку проекта</button></div>
+          <div class="msg" id="saveMsg"></div>
+          <h3>Снимаете телефоном?</h3>
+          <div class="hint" id="lanHint"></div>
+          <div class="row" style="margin-top:6px"><button id="pairBtn">Показать код для телефона</button></div>
+          <div id="pairOut" class="row" hidden style="margin-top:6px"><span class="code" id="pairCode"></span><span class="hint" id="pairExp"></span><button class="small" id="pairNew">Новый код</button></div>
+        </div>
+        <div id="srvRemote" hidden>
+          <div class="hint" style="margin-top:8px">Отправьте фото на компьютер, где запущен сайт. Код показан на странице съёмки на компьютере (раздел 5).</div>
+          <div class="row" style="margin-top:6px">
+            <input id="codeIn" type="text" inputmode="numeric" maxlength="7" placeholder="000000" autocomplete="one-time-code" />
+            <button id="sendRemote" class="primary big">Отправить на компьютер</button>
+          </div>
+          <div class="msg" id="remoteMsg"></div>
+        </div>
+        <div id="srvNone" class="hint" hidden style="margin-top:8px">Сервер разработки не найден — скачайте архив и передайте его на компьютер.</div>
+        <div class="row" style="margin-top:10px">
+          <button id="zipBtn">Скачать архив (.zip)</button>
+          <button id="jsonBtn" class="small">capture.json</button>
+          <button id="clearBtn" class="small">Начать заново</button>
+        </div>
+        <div class="msg" id="zipMsg"></div>
+        <details><summary>Посмотреть capture.json</summary><pre class="json" id="jsonOut"></pre></details>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

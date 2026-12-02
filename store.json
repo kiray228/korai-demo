@@ -1,0 +1,20 @@
+{
+  "name": "KorAI Optics",
+  "tagline": {
+    "ru": "Примерка очков онлайн",
+    "en": "Try glasses on online",
+    "kk": "Көзілдірікті онлайн киіп көріңіз"
+  },
+  "whatsapp": "77000000000",
+  "phone": "+7 700 000 00 00",
+  "instagram": "korai.optics",
+  "address": {
+    "ru": "Алматы, пр. Абая 10",
+    "en": "Almaty, Abay Ave 10",
+    "kk": "Алматы, Абай д-лы 10"
+  },
+  "currency": "₸",
+  "numberLocale": "ru-RU",
+  "defaultLang": "ru",
+  "accent": "#7c5cff"
+}

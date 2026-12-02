@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KorAI — оцифровка оправы по фото</title>
+  <style>:root{--bg:#f3f1ee;--card:#fff;--ink:#1d1d1f;--mute:#6b6b70;--line:#e2dfda;--accent:#0a7c6b;--accent-ink:#fff;--warn:#b45309;--bad:#b91c1c;--ok:#15803d;--left:#1593d6;--right:#d6247f}*{box-sizing:border-box}[hidden]{display:none!important}html,body{background:var(--bg);color:var(--ink);margin:0;font:14px/1.45 system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif}header{max-width:1280px;margin:0 auto;padding:14px 16px 4px}header h1{margin:0;font-size:20px}header p{color:var(--mute);margin:4px 0 0}main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:start;gap:12px;max-width:1280px;margin:0 auto;padding:8px 16px 40px;display:grid}@media (max-width:920px){main{grid-template-columns:minmax(0,1fr)}}.col{flex-direction:column;gap:12px;min-width:0;display:flex}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;min-width:0;padding:12px 14px}.card h2{margin:0 0 8px;font-size:15px}.row{flex-wrap:wrap;align-items:center;gap:8px;display:flex}.row+.row,.row+.slots,.slots+.row,.slots+.hint{margin-top:8px}button,select,input,textarea{font:inherit;color:inherit}button{border:1px solid var(--line);cursor:pointer;background:#f7f6f3;border-radius:8px;padding:7px 12px}button:hover{background:#efede8}button.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}button.primary:hover{filter:brightness(1.08)}button.big{padding:10px 16px;font-size:15px;font-weight:600}button.small{padding:4px 8px;font-size:12px}button:disabled{opacity:.5;cursor:default}input[type=text],input[type=number],select,textarea{border:1px solid var(--line);background:#fff;border-radius:8px;min-width:0;padding:6px 8px}input[type=color]{border:1px solid var(--line);background:0 0;border-radius:6px;flex:none;width:38px;height:30px;padding:0}input[type=range]{accent-color:var(--accent)}#size{width:150px;font-size:16px}.hint{color:var(--mute);font-size:12px}.ok{color:var(--ok)}.warn{color:var(--warn)}.bad{color:var(--bad)}.slots{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;display:grid}.slot{border:2px solid var(--line);cursor:pointer;background:#faf9f7;border-radius:12px;flex-direction:column;gap:5px;min-width:0;padding:6px;display:flex}.slot.on{border-color:var(--accent);background:#ecf7f4}.slot.over{border-style:dashed;border-color:var(--accent)}.slot-head{flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px;display:flex}.slot-head b{font-size:13px}.badge{color:var(--mute);white-space:nowrap;background:#e9e6e1;border-radius:99px;padding:1px 7px;font-size:11px}.badge.ok{color:var(--ok);background:#dcf3e5}.badge.warn{color:var(--warn);background:#fdf0dc}.badge.bad{color:var(--bad);background:#fde3e3}.slot-thumb{aspect-ratio:4/3;border:1px solid var(--line);background:#fff;border-radius:8px;justify-content:center;align-items:center;display:flex;overflow:hidden}.slot-thumb img{object-fit:contain;width:100%;height:100%;display:block}.slot-thumb svg{width:92%;height:auto}.slot-btns{flex-wrap:wrap;gap:4px;display:flex}.slot-btns button{flex:64px;min-width:0;padding:4px 6px;font-size:12px}@media (max-width:480px){.slots{gap:5px}.slot{padding:4px}.card{padding:10px}}.slot-what{color:var(--mute);font-size:11px;line-height:1.3}.howto{background:#faf9f7;border-radius:10px;grid-template-columns:200px minmax(0,1fr);align-items:center;gap:10px;margin-bottom:8px;padding:6px 10px;display:grid}.howto svg{width:100%;height:auto;display:block}.howto p{margin:0;font-size:13px}@media (max-width:560px){.howto{grid-template-columns:minmax(0,1fr)}.howto svg{max-width:260px;margin:0 auto}}#photoWrap{background:repeating-conic-gradient(#e9e6e1 0 25%, #f3f1ee 0 50%) 0 0 / 16px 16px;touch-action:none;border-radius:8px;position:relative;overflow:hidden}#photo{cursor:crosshair;width:100%;height:auto;display:block}#photoEmpty{text-align:center;color:var(--mute);padding:60px 12px}#progress{color:var(--accent);min-height:0;margin-top:6px;font-size:13px;font-weight:600}#messages{margin:6px 0 0;padding:0;font-size:13px;list-style:none}#messages li{padding:3px 0}.toolbar{grid-template-columns:repeat(auto-fit,minmax(210px,1fr));align-items:center;gap:8px 14px;margin-bottom:8px;display:grid}.toolbar label{color:var(--mute);flex-direction:column;gap:2px;font-size:12px;display:flex}.toolbar label b{color:var(--ink);font-weight:600}.toolbar label.inline{flex-direction:row;align-items:center;gap:6px}.lens-status{flex-direction:column;gap:4px;margin-top:8px;font-size:13px;display:flex}.lens-status div{flex-wrap:wrap;align-items:baseline;gap:6px;display:flex}.dot{border-radius:50%;flex:none;width:10px;height:10px;display:inline-block}.markers{flex-wrap:wrap;gap:6px;margin-bottom:6px;display:flex}.markers button{align-items:center;gap:6px;padding:5px 10px;font-size:13px;display:inline-flex}.markers button.armed{outline:2px solid var(--accent);background:#ecf7f4}.markers .num{color:#fff;border-radius:50%;justify-content:center;align-items:center;width:18px;height:18px;font-size:11px;font-weight:700;display:inline-flex}#markerHint{color:var(--ink);min-height:18px;margin-bottom:6px;font-size:12px}table.meas{border-collapse:collapse;width:100%;font-size:13px}table.meas td,table.meas th{border-bottom:1px solid var(--line);vertical-align:top;text-align:left;padding:4px 0}table.meas td:first-child,table.meas th:first-child{color:var(--mute);width:34%;padding-right:8px}table.per td:first-child{width:18%;color:var(--ink);font-weight:600}table.per td:nth-child(2){width:30%;color:var(--mute);padding-right:8px;font-size:12px}.sw{vertical-align:-2px;border:1px solid #0003;border-radius:4px;width:14px;height:14px;margin-right:4px;display:inline-block}.form{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;display:grid}@media (max-width:420px){.form{grid-template-columns:minmax(0,1fr)}}.form label{color:var(--mute);flex-direction:column;gap:2px;min-width:0;font-size:12px;display:flex}.form label.wide{grid-column:1/-1}.form label .ctl{color:var(--ink);align-items:center;gap:6px;display:flex}.form label .ctl input[type=text],.form label .ctl input[type=number],.form label .ctl select{flex:1;min-width:0}.form label .ctl input[type=range]{flex:1}.form .sub{color:var(--ink);border-top:1px solid var(--line);grid-column:1/-1;margin-top:6px;padding-top:8px;font-size:13px;font-weight:600}.form .sub .hint{font-weight:400}.form .checks{flex-wrap:wrap;grid-column:1/-1;gap:14px;display:flex}.form .checks label{color:var(--ink);flex-direction:row;align-items:center;gap:5px}textarea{resize:vertical;width:100%}.tabs{flex-wrap:wrap;gap:6px;margin-bottom:8px;display:flex}.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}#view3d,#tryon{background:#e6e3de;border-radius:8px;width:100%;height:380px;position:relative;overflow:hidden}@media (max-width:560px){#view3d,#tryon{height:300px}}#view3d canvas,#tryon canvas{display:block;width:100%!important;height:100%!important}#tryonMsg{text-align:center;color:var(--mute);pointer-events:none;justify-content:center;align-items:center;padding:20px;display:flex;position:absolute;top:0;bottom:0;left:0;right:0}#tryonMsg.err{color:#fff;background:#141416e0;border-radius:10px;padding:10px 12px;font-weight:600;top:auto;bottom:10px;left:10px;right:10px}.app-cta{background:#ecf7f4;border:1px solid #b9e2d8;border-radius:10px;flex-wrap:wrap;align-items:center;gap:10px;margin-bottom:10px;padding:8px 10px;display:flex}.app-cta .hint{flex:1;min-width:160px}pre#json{color:#d9e4de;white-space:pre;background:#1b1c1f;border-radius:8px;max-height:360px;margin:0;padding:10px;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow:auto}ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:3px 0}code{background:#efede8;border-radius:4px;padding:1px 5px;font-size:12px}.check{margin-top:6px;font-size:12px}.check div{padding:1px 0}.busy #work,.busy .slots{opacity:.6;pointer-events:none}</style>
+  <script type="module" crossorigin src="../assets/digitize-Cxs-t8X_.js"></script>
+  <link rel="modulepreload" crossorigin href="../assets/defineProperty-Dh_H4_pV.js">
+  <link rel="modulepreload" crossorigin href="../assets/preload-helper-c35zNk3E.js">
+  <link rel="modulepreload" crossorigin href="../assets/OrbitControls-AB9OTk7w.js">
+  <link rel="modulepreload" crossorigin href="../assets/factory-Be6yNQL5.js">
+  <link rel="modulepreload" crossorigin href="../assets/size-_bvDuA6_.js">
+</head>
+<body>
+  <header>
+    <h1>Оцифровка оправы по фото</h1>
+    <p>Сфотографируйте настоящую оправу спереди (и по желанию сбоку и сверху) — получите точную форму линз, размеры, наклон и изгиб дужек, цвета. Потом сразу примерьте её на своё лицо вживую.</p>
+    <p><a href="./capture.html" style="color: var(--accent); font-weight: 600">Сделать точную копию: фотосессия оправы →</a></p>
+  </header>
+
+  <main>
+    <div class="col">
+      <section class="card" id="photos">
+        <h2>1. Фото оправы и размер</h2>
+        <div class="row">
+          <label for="size"><b>Размер на дужке</b></label>
+          <input id="size" type="text" inputmode="text" autocomplete="off" placeholder="52□18-145" value="52□18-145" />
+          <span id="sizeInfo" class="hint"></span>
+        </div>
+        <div class="hint" style="margin-top:4px">Ширина линзы □ переносица — длина дужки (напечатано внутри дужки): нужен, чтобы перевести пиксели в миллиметры.</div>
+        <div class="slots" id="slots">
+          <div class="slot on" data-view="front">
+            <div class="slot-head"><b>Спереди</b><span class="badge" id="badge_front">нужно</span></div>
+            <div class="slot-thumb" id="thumb_front"></div>
+            <div class="slot-btns"><button data-act="file" class="primary">Файл</button><button data-act="camera">Камера</button></div>
+            <div class="slot-what">форма линз, переносица, ободок, цвета и тон линз</div>
+          </div>
+          <div class="slot" data-view="side">
+            <div class="slot-head"><b>Сбоку</b><span class="badge" id="badge_side">по желанию</span></div>
+            <div class="slot-thumb" id="thumb_side"></div>
+            <div class="slot-btns"><button data-act="file">Файл</button><button data-act="camera">Камера</button><button data-act="clear" class="clear" hidden title="Убрать это фото">Убрать</button></div>
+            <div class="slot-what">наклон оправы, шарнир, изгиб и толщина дужки, точная высота</div>
+          </div>
+          <div class="slot" data-view="top">
+            <div class="slot-head"><b>Сверху</b><span class="badge" id="badge_top">по желанию</span></div>
+            <div class="slot-thumb" id="thumb_top"></div>
+            <div class="slot-btns"><button data-act="file">Файл</button><button data-act="camera">Камера</button><button data-act="clear" class="clear" hidden title="Убрать это фото">Убрать</button></div>
+            <div class="slot-what">изгиб передней части (wrap) и её толщина</div>
+          </div>
+        </div>
+        <div class="hint">Фото сзади и снизу не нужны: оправа симметрична, всё видно спереди, сбоку и сверху. Линзы ищутся только на фото спереди. Фото можно перетащить прямо на карточку. Переходите к следующей оправе — уберите её фото сбоку и сверху кнопкой «Убрать».</div>
+        <input id="fileInput" type="file" accept="image/*" hidden />
+        <input id="cameraInput" type="file" accept="image/*" capture="environment" hidden />
+        <div class="row">
+          <span class="hint">Проверить на демо (3 фото):</span>
+          <select id="demoSel"></select>
+          <button id="btnDemo">Демо-фото</button>
+        </div>
+      </section>
+
+      <section class="card" id="work">
+        <h2 id="workTitle">2. Фото спереди: контур линз</h2>
+        <div class="howto" id="howto"></div>
+        <div id="toolsFront">
+          <div class="toolbar">
+            <label>Контуры двух линз
+              <select id="combine">
+                <option value="auto">Авто (среднее, если линзы похожи)</option>
+                <option value="avg">Среднее двух линз</option>
+                <option value="left">Только левая на фото</option>
+                <option value="right">Только правая на фото</option>
+              </select>
+            </label>
+            <label class="inline"><input id="showMask" type="checkbox" checked /> Показывать заливку линз</label>
+            <label class="inline"><input id="useVs" type="checkbox" /> Исправлять ракурс по фото сбоку (если фото спереди снято заметно сверху)</label>
+            <div class="row"><button id="btnRedetect" class="small">Найти заново</button><button id="btnResetHandles" class="small">Сбросить правки точек</button><button id="btnUndo" class="small">Отменить (Ctrl+Z)</button></div>
+          </div>
+          <details>
+            <summary class="hint">Поиск по ровному фону (допуск, порог)</summary>
+            <div class="toolbar" style="margin-top:6px">
+              <label>Допуск цвета линзы: <b id="tolVal">12</b>
+                <input id="tol" type="range" min="3" max="50" step="1" value="12" />
+              </label>
+              <label>Порог фона: <b id="fgVal">авто</b>
+                <input id="fgThr" type="range" min="4" max="40" step="1" value="12" />
+              </label>
+              <label class="inline"><input id="gradient" type="checkbox" /> Градиентные линзы (плавный переход цвета)</label>
+            </div>
+            <div class="hint">Используются, только когда оправа снята на ровном светлом фоне. Ваши правки точек при изменении этих настроек сохраняются.</div>
+          </details>
+        </div>
+        <div id="toolsMarkers" hidden>
+          <div class="markers" id="markerList"></div>
+          <div id="markerHint"></div>
+          <div class="row" style="margin-bottom:8px"><button id="btnAutoMarkers" class="small">Расставить автоматически</button><button id="btnUndo2" class="small">Отменить (Ctrl+Z)</button></div>
+        </div>
+        <div id="photoWrap">
+          <div id="photoEmpty">Загрузите фото или нажмите «Демо-фото»</div>
+          <canvas id="photo" hidden></canvas>
+        </div>
+        <div id="progress" aria-live="polite"></div>
+        <div class="lens-status" id="lensStatus"></div>
+        <div class="hint" id="clickHint" style="margin-top:6px"></div>
+        <ul id="messages"></ul>
+      </section>
+
+      <section class="card">
+        <h2>Что измерено по каждому фото</h2>
+        <table class="meas per" id="perPhoto"></table>
+        <h2 style="margin-top:12px">Подробно (фото спереди)</h2>
+        <table class="meas" id="meas"></table>
+        <div class="check" id="check"></div>
+      </section>
+    </div>
+
+    <div class="col">
+      <section class="card">
+        <h2>3. Данные модели</h2>
+        <div class="form">
+          <label>Название модели<div class="ctl"><input id="f_name" type="text" value="Новая модель" /></div></label>
+          <label>Артикул (sku)<div class="ctl"><input id="f_sku" type="text" value="KR-NEW-001" /></div></label>
+          <label>Код (id, латиницей)<div class="ctl"><input id="f_id" type="text" value="novaya-model" /></div></label>
+          <label>Бренд<div class="ctl"><input id="f_brand" type="text" value="KorAI" /></div></label>
+          <label>Цена<div class="ctl"><input id="f_price" type="number" min="0" step="500" value="45000" /></div></label>
+          <label>Категория<div class="ctl"><select id="f_category"><option value="optical">Оправа (с прозрачными линзами)</option><option value="sun">Солнцезащитные</option></select></div></label>
+          <label>Пол<div class="ctl"><select id="f_gender"><option value="unisex">Унисекс</option><option value="female">Женские</option><option value="male">Мужские</option></select></div></label>
+          <label>Форма (для фильтров)<div class="ctl"><select id="f_shape"></select></div></label>
+          <label>Материал<div class="ctl"><select id="f_material"><option value="acetate">Ацетат (пластик)</option><option value="metal">Металл (тонкая)</option><option value="browline">Браулайн</option><option value="rimless">Безободковая</option></select></div></label>
+          <label>Название цвета<div class="ctl"><input id="f_colorName" type="text" value="Основной" /></div></label>
+
+          <div class="sub">Размеры, мм</div>
+          <label>Ширина линзы<div class="ctl"><input id="f_lensWidth" type="number" min="30" max="70" step="0.5" /></div></label>
+          <label>Высота линзы (измерена)<div class="ctl"><input id="f_lensHeight" type="number" min="24" max="64" step="0.1" /></div></label>
+          <label>Переносица<div class="ctl"><input id="f_bridge" type="number" min="8" max="30" step="0.5" /></div></label>
+          <label>Дужка<div class="ctl"><input id="f_temple" type="number" min="100" max="170" step="5" /></div></label>
+          <label>Толщина ободка (измерена)<div class="ctl"><input id="f_rim" type="number" min="0.5" max="9" step="0.1" /></div></label>
+          <label>Глубина (толщина) оправы<div class="ctl"><input id="f_depth" type="number" min="0.8" max="9" step="0.1" /></div></label>
+
+          <div class="sub">Конструкция <span class="hint">— по фото сбоку и сверху; пустое поле = как обычно</span></div>
+          <label>Изгиб передней части (wrap), °<div class="ctl"><input id="f_wrap" type="number" min="0" max="12" step="0.5" value="5" /></div></label>
+          <label>Наклон оправы (пантоскопический), °<div class="ctl"><input id="f_pantoTilt" type="number" min="0" max="15" step="0.5" placeholder="7" /></div></label>
+          <label>Высота шарнира над центром линз, мм<div class="ctl"><input id="f_hingeHeight" type="number" min="-12" max="12" step="0.5" placeholder="авто" /></div></label>
+          <label>Начало изгиба дужки (доля длины)<div class="ctl"><input id="f_templeBendAt" type="number" min="0.5" max="0.92" step="0.01" placeholder="0.72" /></div></label>
+          <label>Конец дужки вниз, °<div class="ctl"><input id="f_templeDrop" type="number" min="0" max="60" step="1" placeholder="30" /></div></label>
+          <label>Высота дужки у шарнира, мм<div class="ctl"><input id="f_templeHeight" type="number" min="0.8" max="14" step="0.1" placeholder="авто" /></div></label>
+          <label>Дужки<div class="ctl"><select id="f_templeMaterial"><option value="">Как у передней части</option><option value="acetate">Ацетат (широкие пластиковые)</option><option value="metal">Металл (тонкая проволока)</option></select></div></label>
+          <label>Цвет дужек<div class="ctl"><input id="f_templeColorOn" type="checkbox" title="Дужки другого цвета" /><input id="f_templeColor" type="color" value="#1d1e20" /><input id="f_templeColorHex" type="text" value="#1d1e20" /></div></label>
+
+          <div class="sub">Цвета</div>
+          <label>Узор оправы<div class="ctl"><select id="f_pattern"><option value="solid">Однотонный</option><option value="tortoise">Черепаховый</option><option value="crystal">Прозрачный (кристалл)</option><option value="gradient">Градиент</option></select></div></label>
+          <label>Цвет оправы<div class="ctl"><input id="f_frameColor" type="color" value="#1d1e20" /><input id="f_frameColorHex" type="text" value="#1d1e20" /></div></label>
+          <label>Второй цвет (узор / градиент)<div class="ctl"><input id="f_frameColor2" type="color" value="#2a160a" /><input id="f_frameColor2Hex" type="text" value="#2a160a" /></div></label>
+          <label>Цвет металла (петли, носоупоры)<div class="ctl"><input id="f_metalColor" type="color" value="#c9a45c" /><input id="f_metalColorHex" type="text" value="#c9a45c" /></div></label>
+
+          <div class="sub">Линзы</div>
+          <label>Тип<div class="ctl"><select id="f_lensType"><option value="clear">Прозрачные</option><option value="tinted">Тонированные</option><option value="gradient">Градиентные</option><option value="mirror">Зеркальные</option><option value="photochromic">Фотохромные</option></select></div></label>
+          <label>Цвет линз<div class="ctl"><input id="f_lensColor" type="color" value="#f4f8ff" /><input id="f_lensColorHex" type="text" value="#f4f8ff" /></div></label>
+          <label>Непрозрачность: <span id="f_lensOpacityVal">0.06</span><div class="ctl"><input id="f_lensOpacity" type="range" min="0" max="1" step="0.01" value="0.06" /></div></label>
+          <label>Цвет зеркала<div class="ctl"><input id="f_mirrorColor" type="color" value="#3fa9ff" /><input id="f_mirrorColorHex" type="text" value="#3fa9ff" /></div></label>
+
+          <div class="checks">
+            <label><input id="f_nosePads" type="checkbox" /> Носоупоры (металл)</label>
+            <label><input id="f_doubleBridge" type="checkbox" /> Двойная переносица</label>
+            <label><input id="f_rivets" type="checkbox" /> Заклёпки</label>
+          </div>
+          <label class="wide">Описание (рус)<textarea id="f_descRu" rows="2"></textarea></label>
+          <label class="wide">Описание (англ)<textarea id="f_descEn" rows="2"></textarea></label>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>4. Предпросмотр и примерка</h2>
+        <div class="app-cta">
+          <button id="btnApp" class="primary big">Примерить в приложении</button>
+          <span class="hint">Откроет приложение примерки в новой вкладке: эта модель будет первой в каталоге и сразу включится камера (зеркало вживую).</span>
+        </div>
+        <div class="tabs"><button id="tab3d" class="on">3D-оправа</button><button id="tabTry">Примерка здесь</button></div>
+        <div id="pane3d"><div id="view3d"></div><div class="hint" style="margin-top:4px">Потяните, чтобы повернуть. Колесо — приблизить.</div></div>
+        <div id="paneTry" hidden>
+          <div class="row">
+            <button id="btnLive" class="primary">Камера — вживую</button>
+            <button id="btnFace">Фото лица</button>
+            <button id="btnPortrait" hidden>Тестовый портрет</button>
+            <button id="btnStopLive" hidden>Выключить камеру</button>
+            <input id="faceInput" type="file" accept="image/*" hidden />
+          </div>
+          <div id="tryon" style="margin-top:8px"><div id="tryonMsg">Включите камеру или загрузите фото лица анфас — оправа появится на лице.</div></div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>5. Готовая запись для каталога</h2>
+        <div class="row">
+          <button id="btnSave" class="primary" hidden>Сохранить в каталог</button>
+          <button id="btnCopy">Скопировать JSON</button>
+          <button id="btnDownload">Скачать .json</button>
+          <span id="copyInfo" class="hint"></span>
+        </div>
+        <div id="saveInfo" class="hint" style="margin-top:6px"></div>
+        <pre id="json" style="margin-top:8px"></pre>
+        <ol class="steps">
+          <li><b>При запущенном <code>npm run dev</code></b>: кнопка «Сохранить в каталог» сама добавит модель в <code>public/catalog.json</code> (или обновит модель с тем же кодом id).</li>
+          <li>Иначе нажмите «Скопировать JSON» (или скачайте файл) и откройте <code>catalog.json</code>: в папке сайта (рядом с <code>index.html</code>), а в исходниках — <code>public/catalog.json</code>.</li>
+          <li>Вставьте скопированный блок <b>внутрь списка</b> <code>[ … ]</code>: после последнего товара поставьте запятую и вставьте блок.</li>
+          <li>Сохраните файл и обновите страницу примерки (Ctrl+F5). (Команда <code>npm run catalog:export</code> перезапишет <code>catalog.json</code> данными из исходников — после неё добавьте модель снова.)</li>
+          <li>Другой цвет той же модели: в поле <code>variants</code> скопируйте блок цвета и поменяйте <code>id</code>, <code>label</code>, <code>swatch</code> и <code>overrides</code> (например <code>{"frameColor": "#7a1f3d"}</code>).</li>
+        </ol>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

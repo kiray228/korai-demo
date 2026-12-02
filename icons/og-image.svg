@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <!-- Link preview (WhatsApp / Telegram / Instagram / Facebook / X): rendered to og-image.png by `npm run icons`. -->
+  <defs>
+    <radialGradient id="glow" cx="0.5" cy="0" r="0.75">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="1" cy="1" r="0.6">
+      <stop offset="0" stop-color="#7c5cff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7c5cff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0b0b10"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <g transform="translate(600 228)" fill="none" stroke="#a48dff" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="-262" y="-74" width="236" height="160" rx="68" fill="#7c5cff" fill-opacity="0.18" stroke-width="22"/>
+    <rect x="26" y="-74" width="236" height="160" rx="68" fill="#7c5cff" fill-opacity="0.18" stroke-width="22"/>
+    <path d="M-26 -22 Q0 -46 26 -22" stroke-width="18"/>
+    <path d="M-262 -26 L-306 -52" stroke-width="16"/>
+    <path d="M262 -26 L306 -52" stroke-width="16"/>
+  </g>
+  <g font-family="Segoe UI, Roboto, Helvetica Neue, Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="430" font-size="76" font-weight="700" fill="#f4f4f8">Примерка очков онлайн</text>
+    <text x="600" y="500" font-size="36" fill="#b9b9c8">Камера телефона · 3D-оправы · заказ в WhatsApp</text>
+    <text x="600" y="570" font-size="30" font-weight="600" fill="#a48dff" letter-spacing="4">KorAI</text>
+  </g>
+</svg>

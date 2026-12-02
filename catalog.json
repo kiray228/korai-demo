@@ -1,0 +1,1830 @@
+[
+  {
+    "id": "aurora",
+    "hidden": true,
+    "sku": "KR-SU-001",
+    "name": "Aurora",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 95000,
+    "description": {
+      "ru": "Авиаторы с тонкой металлической оправой и синими зеркальными линзами. Лёгкие, с мягкими накладками на переносице — удобно весь день.",
+      "en": "Aviators with a slim metal frame and blue mirror lenses. Lightweight, with soft nose pads for all-day comfort.",
+      "kk": "Жұқа металл жақтаулы, көк айналы линзалы авиатор көзілдірігі. Жеңіл, мұрын жастықшалары жұмсақ — күні бойы ыңғайлы."
+    },
+    "tags": [
+      "premium",
+      "bestseller",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "aviator",
+      "material": "metal",
+      "lensWidth": 58,
+      "lensHeight": 50,
+      "bridgeWidth": 14,
+      "templeLength": 140,
+      "rimThickness": 1.2,
+      "frameDepth": 1.6,
+      "pattern": "solid",
+      "frameColor": "#c9a45c",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "mirror",
+        "color": "#2b3a52",
+        "opacity": 0.85,
+        "mirrorColor": "#3fa9ff"
+      },
+      "wrapAngle": 6,
+      "doubleBridge": true,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото / синее зеркало",
+          "en": "Gold / blue mirror",
+          "kk": "Алтын / көк айна"
+        },
+        "swatch": [
+          "#c9a45c",
+          "#3fa9ff"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро / синее зеркало",
+          "en": "Silver / blue mirror",
+          "kk": "Күміс / көк айна"
+        },
+        "swatch": [
+          "#c8ccd2",
+          "#3fa9ff"
+        ],
+        "overrides": {
+          "frameColor": "#c8ccd2",
+          "metalColor": "#c8ccd2"
+        }
+      },
+      {
+        "id": "gunmetal",
+        "label": {
+          "ru": "Графит / серое зеркало",
+          "en": "Gunmetal / grey mirror",
+          "kk": "Графит / сұр айна"
+        },
+        "swatch": [
+          "#4a4d52",
+          "#9aa6b2"
+        ],
+        "overrides": {
+          "frameColor": "#4a4d52",
+          "metalColor": "#4a4d52",
+          "lens": {
+            "mirrorColor": "#9aa6b2"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "steppe",
+    "hidden": true,
+    "sku": "KR-SU-002",
+    "name": "Steppe",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "male",
+    "price": 42000,
+    "description": {
+      "ru": "Классические вайфареры из ацетата с заклёпками на фронтальных углах. Серые линзы защищают от UV-400 и яркого солнца.",
+      "en": "Classic acetate wayfarers with rivets on the front corners. Grey lenses block UV-400 and bright sun.",
+      "kk": "Алдыңғы бұрыштарында заклёпкалары бар, ацетаттан жасалған классикалық вайфарер. Сұр линзалар UV-400 сәулесінен қорғайды."
+    },
+    "tags": [
+      "bestseller",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "wayfarer",
+      "material": "acetate",
+      "lensWidth": 52,
+      "lensHeight": 40,
+      "bridgeWidth": 19,
+      "templeLength": 145,
+      "rimThickness": 6,
+      "frameDepth": 5.5,
+      "pattern": "solid",
+      "frameColor": "#1d1e20",
+      "metalColor": "#4a4d52",
+      "lens": {
+        "type": "tinted",
+        "color": "#2f3236",
+        "opacity": 0.82
+      },
+      "wrapAngle": 4,
+      "rivets": true
+    },
+    "variants": [
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#2f3236"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "havana",
+        "label": {
+          "ru": "Гавана (черепаха)",
+          "en": "Havana tortoise",
+          "kk": "Гавана (тасбақа)"
+        },
+        "swatch": [
+          "#6b4424",
+          "#5a3f2a"
+        ],
+        "overrides": {
+          "pattern": "tortoise",
+          "frameColor": "#6b4424",
+          "frameColor2": "#3a2414",
+          "lens": {
+            "color": "#5a3f2a"
+          }
+        }
+      },
+      {
+        "id": "olive",
+        "label": {
+          "ru": "Оливковый",
+          "en": "Olive",
+          "kk": "Зәйтүн"
+        },
+        "swatch": [
+          "#4f5a3a",
+          "#3d4a3a"
+        ],
+        "overrides": {
+          "frameColor": "#4f5a3a",
+          "lens": {
+            "color": "#3d4a3a",
+            "type": "tinted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "almaty-noir",
+    "hidden": true,
+    "sku": "KR-SU-003",
+    "name": "Almaty Noir",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 48000,
+    "oldPrice": 58000,
+    "description": {
+      "ru": "Квадратная оправа из плотного ацетата в строгом чёрном цвете. Подойдёт для городского стиля и деловых образов.",
+      "en": "A square frame in dense acetate and a sharp black finish. Works for city style and business looks.",
+      "kk": "Тығыз ацетаттан жасалған шаршы жақтау, қатаң қара түсті. Қала стиліне және іскерлік бейнеге сай келеді."
+    },
+    "tags": [
+      "sale",
+      "new",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "square",
+      "material": "acetate",
+      "lensWidth": 54,
+      "lensHeight": 46,
+      "bridgeWidth": 18,
+      "templeLength": 145,
+      "rimThickness": 5.5,
+      "frameDepth": 5,
+      "pattern": "solid",
+      "frameColor": "#1d1e20",
+      "metalColor": "#4a4d52",
+      "lens": {
+        "type": "tinted",
+        "color": "#2f3236",
+        "opacity": 0.82
+      },
+      "wrapAngle": 5
+    },
+    "variants": [
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#2f3236"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "burgundy",
+        "label": {
+          "ru": "Бордо",
+          "en": "Burgundy",
+          "kk": "Бордо"
+        },
+        "swatch": [
+          "#6e1f2a",
+          "#4a1a22"
+        ],
+        "overrides": {
+          "frameColor": "#6e1f2a",
+          "lens": {
+            "color": "#4a1a22",
+            "type": "tinted"
+          }
+        }
+      },
+      {
+        "id": "navy",
+        "label": {
+          "ru": "Тёмно-синий",
+          "en": "Navy",
+          "kk": "Күлгін көк"
+        },
+        "swatch": [
+          "#1f2d4a",
+          "#1b2538"
+        ],
+        "overrides": {
+          "frameColor": "#1f2d4a",
+          "lens": {
+            "color": "#1b2538",
+            "type": "tinted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "sary-arka",
+    "hidden": true,
+    "sku": "KR-SU-004",
+    "name": "Sary-Arka",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 36000,
+    "description": {
+      "ru": "Тонкая круглая металлическая оправа в стиле ретро. Оттенок G-15 мягко снижает яркость, а цвет линз остаётся классическим.",
+      "en": "Slim round metal frame with a retro feel. G-15 green tint softens glare with a classic look.",
+      "kk": "Ретро стиліндегі жұқа дөңгелек металл жақтау. G-15 жасыл реңкі жарықты жұмсартады."
+    },
+    "tags": [
+      "new"
+    ],
+    "spec": {
+      "shape": "round",
+      "material": "metal",
+      "lensWidth": 50,
+      "lensHeight": 48,
+      "bridgeWidth": 20,
+      "templeLength": 145,
+      "rimThickness": 1.3,
+      "frameDepth": 1.8,
+      "pattern": "solid",
+      "frameColor": "#4a4d52",
+      "metalColor": "#4a4d52",
+      "lens": {
+        "type": "tinted",
+        "color": "#3d4a3a",
+        "opacity": 0.8
+      },
+      "wrapAngle": 5,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gunmetal",
+        "label": {
+          "ru": "Графит / G-15",
+          "en": "Gunmetal / G-15",
+          "kk": "Графит / G-15"
+        },
+        "swatch": [
+          "#4a4d52",
+          "#3d4a3a"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото / G-15",
+          "en": "Gold / G-15",
+          "kk": "Алтын / G-15"
+        },
+        "swatch": [
+          "#c9a45c",
+          "#3d4a3a"
+        ],
+        "overrides": {
+          "frameColor": "#c9a45c",
+          "metalColor": "#c9a45c"
+        }
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный / G-15",
+          "en": "Black / G-15",
+          "kk": "Қара / G-15"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#3d4a3a"
+        ],
+        "overrides": {
+          "frameColor": "#1d1e20",
+          "metalColor": "#1d1e20"
+        }
+      }
+    ]
+  },
+  {
+    "id": "burana",
+    "hidden": true,
+    "sku": "KR-SU-005",
+    "name": "Burana",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "female",
+    "price": 45000,
+    "description": {
+      "ru": "Кошачий глаз из ацетата с эффектом шампанского кристалла. Женственный силуэт с мягким блеском и коричневыми линзами.",
+      "en": "Cat-eye acetate with a champagne crystal finish: a feminine silhouette with a soft shine and brown lenses.",
+      "kk": "Шампан кристалл әсерімен жасалған мысық көзі формасындағы ацетат. Әйелдік сұлбасы жұмсақ жарқырайды."
+    },
+    "tags": [
+      "new",
+      "premium"
+    ],
+    "spec": {
+      "shape": "cat-eye",
+      "material": "acetate",
+      "lensWidth": 52,
+      "lensHeight": 40,
+      "bridgeWidth": 17,
+      "templeLength": 140,
+      "rimThickness": 5,
+      "frameDepth": 5,
+      "pattern": "crystal",
+      "frameColor": "#d9c3a0",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "tinted",
+        "color": "#5a3f2a",
+        "opacity": 0.8
+      },
+      "wrapAngle": 4
+    },
+    "variants": [
+      {
+        "id": "champagne",
+        "label": {
+          "ru": "Шампань кристалл",
+          "en": "Champagne crystal",
+          "kk": "Шампан кристалл"
+        },
+        "swatch": [
+          "#d9c3a0",
+          "#5a3f2a"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#2f3236"
+        ],
+        "overrides": {
+          "pattern": "solid",
+          "frameColor": "#1d1e20",
+          "lens": {
+            "color": "#2f3236"
+          }
+        }
+      },
+      {
+        "id": "rose",
+        "label": {
+          "ru": "Розовый кристалл",
+          "en": "Rose crystal",
+          "kk": "Раушан кристалл"
+        },
+        "swatch": [
+          "#c98f7a",
+          "#b0606a"
+        ],
+        "overrides": {
+          "frameColor": "#c98f7a",
+          "lens": {
+            "type": "gradient",
+            "color": "#b0606a"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tengri",
+    "hidden": true,
+    "sku": "KR-SU-006",
+    "name": "Tengri",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 52000,
+    "description": {
+      "ru": "Шестиугольные очки из лёгкого металла. Золотая оправа с тонированными линзами G-15 — винтажный характер в современной форме.",
+      "en": "Hexagonal metal frame in gold with G-15 tinted lenses. A vintage character in a modern shape.",
+      "kk": "Жеңіл металдан жасалған алтын түсті алтыбұрышты көзілдірік. Заманауи пішіндегі винтаж мінезі."
+    },
+    "tags": [
+      "bestseller",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "hexagon",
+      "material": "metal",
+      "lensWidth": 52,
+      "lensHeight": 44,
+      "bridgeWidth": 18,
+      "templeLength": 145,
+      "rimThickness": 1.2,
+      "frameDepth": 1.6,
+      "pattern": "solid",
+      "frameColor": "#c9a45c",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "tinted",
+        "color": "#3d4a3a",
+        "opacity": 0.8
+      },
+      "wrapAngle": 6,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото",
+          "en": "Gold",
+          "kk": "Алтын"
+        },
+        "swatch": [
+          "#c9a45c",
+          "#3d4a3a"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро",
+          "en": "Silver",
+          "kk": "Күміс"
+        },
+        "swatch": [
+          "#c8ccd2",
+          "#3d4a3a"
+        ],
+        "overrides": {
+          "frameColor": "#c8ccd2",
+          "metalColor": "#c8ccd2"
+        }
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#2f3236"
+        ],
+        "overrides": {
+          "frameColor": "#1d1e20",
+          "metalColor": "#1d1e20",
+          "lens": {
+            "color": "#2f3236"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "kokshe",
+    "hidden": true,
+    "sku": "KR-SU-007",
+    "name": "Kokshe",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "female",
+    "price": 64000,
+    "oldPrice": 78000,
+    "description": {
+      "ru": "Очки-бабочка с градиентной оправой, которая переходит от тёмно-синего к чёрному. Градиентные линзы сверху вниз — для выразительного образа.",
+      "en": "Butterfly frame with a navy-to-black gradient and graded lenses for a bold, expressive look.",
+      "kk": "Күлгін көктен қараға өтетін градиент жақтаулы көбелек пішінді көзілдірік. Таңқаларлық, көзге түсетін бейне."
+    },
+    "tags": [
+      "sale",
+      "premium"
+    ],
+    "spec": {
+      "shape": "butterfly",
+      "material": "acetate",
+      "lensWidth": 56,
+      "lensHeight": 42,
+      "bridgeWidth": 16,
+      "templeLength": 140,
+      "rimThickness": 5.5,
+      "frameDepth": 5.5,
+      "pattern": "gradient",
+      "frameColor": "#3a4a7a",
+      "frameColor2": "#11182b",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "gradient",
+        "color": "#2f3236",
+        "opacity": 0.85
+      },
+      "wrapAngle": 6
+    },
+    "variants": [
+      {
+        "id": "navy",
+        "label": {
+          "ru": "Синий градиент",
+          "en": "Navy gradient",
+          "kk": "Көк градиент"
+        },
+        "swatch": [
+          "#3a4a7a",
+          "#11182b"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "rose",
+        "label": {
+          "ru": "Розовый градиент",
+          "en": "Rose gradient",
+          "kk": "Раушан градиент"
+        },
+        "swatch": [
+          "#b0606a",
+          "#4a1a24"
+        ],
+        "overrides": {
+          "frameColor": "#b0606a",
+          "frameColor2": "#4a1a24",
+          "lens": {
+            "type": "gradient",
+            "color": "#b0606a"
+          }
+        }
+      },
+      {
+        "id": "olive",
+        "label": {
+          "ru": "Оливковый градиент",
+          "en": "Olive gradient",
+          "kk": "Зәйтүн градиент"
+        },
+        "swatch": [
+          "#6b7a4a",
+          "#2a3320"
+        ],
+        "overrides": {
+          "frameColor": "#6b7a4a",
+          "frameColor2": "#2a3320",
+          "lens": {
+            "type": "gradient",
+            "color": "#3d4a3a"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhetysu",
+    "hidden": true,
+    "sku": "KR-SU-008",
+    "name": "Zhetysu",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "male",
+    "price": 39000,
+    "description": {
+      "ru": "Безоправные очки с зеркальными линзами золотистого оттенка. Почти невесомые, с металлическими дужками и переносицей.",
+      "en": "Rimless glasses with gold mirror lenses. Almost weightless, with metal temples and bridge.",
+      "kk": "Алтын реңкті айналы линзалы жақтаусыз көзілдірік. Салмағы дерлік жоқ, металл дужкалар мен мұрын көпірі."
+    },
+    "tags": [
+      "new",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "oval",
+      "material": "rimless",
+      "lensWidth": 54,
+      "lensHeight": 40,
+      "bridgeWidth": 17,
+      "templeLength": 140,
+      "rimThickness": 1,
+      "frameDepth": 1.2,
+      "pattern": "solid",
+      "frameColor": "#c9a45c",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "mirror",
+        "color": "#3a3126",
+        "opacity": 0.82,
+        "mirrorColor": "#e7b75a"
+      },
+      "wrapAngle": 5,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото / золотое зеркало",
+          "en": "Gold / gold mirror",
+          "kk": "Алтын / алтын айна"
+        },
+        "swatch": [
+          "#c9a45c",
+          "#e7b75a"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро / серебряное зеркало",
+          "en": "Silver / silver mirror",
+          "kk": "Күміс / күміс айна"
+        },
+        "swatch": [
+          "#c8ccd2",
+          "#9fb4c8"
+        ],
+        "overrides": {
+          "frameColor": "#c8ccd2",
+          "metalColor": "#c8ccd2",
+          "lens": {
+            "mirrorColor": "#9fb4c8"
+          }
+        }
+      },
+      {
+        "id": "gunmetal",
+        "label": {
+          "ru": "Графит / серое зеркало",
+          "en": "Gunmetal / grey mirror",
+          "kk": "Графит / сұр айна"
+        },
+        "swatch": [
+          "#4a4d52",
+          "#8fa3b5"
+        ],
+        "overrides": {
+          "frameColor": "#4a4d52",
+          "metalColor": "#4a4d52",
+          "lens": {
+            "mirrorColor": "#8fa3b5"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "tulpar",
+    "hidden": true,
+    "sku": "KR-SU-009",
+    "name": "Tulpar",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "male",
+    "price": 47000,
+    "description": {
+      "ru": "Браулайн: верхняя полоса из ацетата, нижний ободок металлический. Классика, которая подходит большинству лиц.",
+      "en": "Browline design: acetate top bar with a metal lower rim. A classic that suits most faces.",
+      "kk": "Браулайн үлгісі: жоғарғы жолағы ацетаттан, төменгі жиегі металдан. Көптеген бетке жарасатын классика."
+    },
+    "tags": [
+      "bestseller",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "browline",
+      "material": "browline",
+      "lensWidth": 54,
+      "lensHeight": 42,
+      "bridgeWidth": 19,
+      "templeLength": 145,
+      "rimThickness": 4.5,
+      "frameDepth": 5,
+      "pattern": "solid",
+      "frameColor": "#1d1e20",
+      "frameColor2": "#c8ccd2",
+      "metalColor": "#c8ccd2",
+      "lens": {
+        "type": "tinted",
+        "color": "#2f3236",
+        "opacity": 0.82
+      },
+      "wrapAngle": 5
+    },
+    "variants": [
+      {
+        "id": "black-silver",
+        "label": {
+          "ru": "Чёрный / серебро",
+          "en": "Black / silver",
+          "kk": "Қара / күміс"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#c8ccd2"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "havana-gold",
+        "label": {
+          "ru": "Гавана / золото",
+          "en": "Havana / gold",
+          "kk": "Гавана / алтын"
+        },
+        "swatch": [
+          "#6b4424",
+          "#c9a45c"
+        ],
+        "overrides": {
+          "frameColor": "#6b4424",
+          "frameColor2": "#c9a45c",
+          "metalColor": "#c9a45c",
+          "lens": {
+            "color": "#5a3f2a",
+            "type": "tinted"
+          }
+        }
+      },
+      {
+        "id": "navy-gunmetal",
+        "label": {
+          "ru": "Синий / графит",
+          "en": "Navy / gunmetal",
+          "kk": "Көк / графит"
+        },
+        "swatch": [
+          "#1f2d4a",
+          "#4a4d52"
+        ],
+        "overrides": {
+          "frameColor": "#1f2d4a",
+          "frameColor2": "#4a4d52",
+          "metalColor": "#4a4d52"
+        }
+      }
+    ]
+  },
+  {
+    "id": "mangystau",
+    "hidden": true,
+    "sku": "KR-SU-010",
+    "name": "Mangystau",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "female",
+    "price": 55000,
+    "oldPrice": 66000,
+    "description": {
+      "ru": "Прямоугольные очки с градиентом бордо и тёмной тонировкой. Шарниры из розового золота добавляют мягкого блеска.",
+      "en": "Rectangular frame in a burgundy gradient with dark tinted lenses. Rose gold hinges add a soft shine.",
+      "kk": "Бордо градиентті тікбұрышты көзілдірік, қараңғы тонды линзалар. Раушан алтын шарнирлер жұмсақ жарқыл береді."
+    },
+    "tags": [
+      "sale"
+    ],
+    "spec": {
+      "shape": "rectangle",
+      "material": "acetate",
+      "lensWidth": 56,
+      "lensHeight": 40,
+      "bridgeWidth": 18,
+      "templeLength": 140,
+      "rimThickness": 6,
+      "frameDepth": 5.5,
+      "pattern": "gradient",
+      "frameColor": "#7a2e3c",
+      "frameColor2": "#2a0f15",
+      "metalColor": "#c98f7a",
+      "lens": {
+        "type": "gradient",
+        "color": "#2f3236",
+        "opacity": 0.85
+      },
+      "wrapAngle": 5
+    },
+    "variants": [
+      {
+        "id": "burgundy",
+        "label": {
+          "ru": "Бордо градиент",
+          "en": "Burgundy gradient",
+          "kk": "Бордо градиент"
+        },
+        "swatch": [
+          "#7a2e3c",
+          "#2a0f15"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "ink",
+        "label": {
+          "ru": "Чернильный градиент",
+          "en": "Ink gradient",
+          "kk": "Сиялы градиент"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#3a3d42"
+        ],
+        "overrides": {
+          "frameColor": "#1d1e20",
+          "frameColor2": "#3a3d42"
+        }
+      },
+      {
+        "id": "olive",
+        "label": {
+          "ru": "Оливковый градиент",
+          "en": "Olive gradient",
+          "kk": "Зәйтүн градиент"
+        },
+        "swatch": [
+          "#4f5a3a",
+          "#1f261a"
+        ],
+        "overrides": {
+          "frameColor": "#4f5a3a",
+          "frameColor2": "#1f261a",
+          "lens": {
+            "type": "gradient",
+            "color": "#3d4a3a"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "ile",
+    "hidden": true,
+    "sku": "KR-SU-011",
+    "name": "Ile",
+    "brand": "KorAI",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 34000,
+    "description": {
+      "ru": "Овальные очки с фотохромными линзами: в солнце темнеют, в помещении светлеют. Черепаховый узор подходит для каждого дня.",
+      "en": "Oval frame with photochromic lenses that darken in sunlight and clear indoors. Tortoise pattern for everyday wear.",
+      "kk": "Фотохромды линзалы сопақ көзілдірік: күнде қараяды, үйде ашылады. Тасбақа бедерлі өрнек — күнделікті киюге ыңғайлы."
+    },
+    "tags": [
+      "new",
+      "polarized"
+    ],
+    "spec": {
+      "shape": "oval",
+      "material": "acetate",
+      "lensWidth": 52,
+      "lensHeight": 38,
+      "bridgeWidth": 20,
+      "templeLength": 140,
+      "rimThickness": 5,
+      "frameDepth": 5,
+      "pattern": "tortoise",
+      "frameColor": "#6b4424",
+      "frameColor2": "#3a2414",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "photochromic",
+        "color": "#4a4238",
+        "opacity": 0.78
+      },
+      "wrapAngle": 4
+    },
+    "variants": [
+      {
+        "id": "havana",
+        "label": {
+          "ru": "Гавана (черепаха)",
+          "en": "Havana tortoise",
+          "kk": "Гавана (тасбақа)"
+        },
+        "swatch": [
+          "#6b4424",
+          "#3a2414"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#4a4238"
+        ],
+        "overrides": {
+          "pattern": "solid",
+          "frameColor": "#1d1e20"
+        }
+      },
+      {
+        "id": "crystal",
+        "label": {
+          "ru": "Серый кристалл",
+          "en": "Grey crystal",
+          "kk": "Сұр кристалл"
+        },
+        "swatch": [
+          "#8a9099",
+          "#4a4238"
+        ],
+        "overrides": {
+          "pattern": "crystal",
+          "frameColor": "#8a9099"
+        }
+      }
+    ]
+  },
+  {
+    "id": "abai",
+    "hidden": true,
+    "sku": "KR-OP-001",
+    "name": "Abai",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "unisex",
+    "price": 28000,
+    "description": {
+      "ru": "Круглая металлическая оправа с тонкими дужками и накладками на переносице. Классика для повседневной носки с прозрачными линзами.",
+      "en": "Round metal frame with slim temples and nose pads. A daily classic with clear lenses.",
+      "kk": "Дөңгелек металл жақтау, жұқа дужкалар мен мұрын жастықшалары. Күнделікті киюге арналған классика, мөлдір линзалар."
+    },
+    "tags": [
+      "bestseller"
+    ],
+    "spec": {
+      "shape": "round",
+      "material": "metal",
+      "lensWidth": 48,
+      "lensHeight": 44,
+      "bridgeWidth": 20,
+      "templeLength": 145,
+      "rimThickness": 1.3,
+      "frameDepth": 1.8,
+      "pattern": "solid",
+      "frameColor": "#c9a45c",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 4,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото",
+          "en": "Gold",
+          "kk": "Алтын"
+        },
+        "swatch": "#c9a45c",
+        "overrides": {}
+      },
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро",
+          "en": "Silver",
+          "kk": "Күміс"
+        },
+        "swatch": "#c8ccd2",
+        "overrides": {
+          "frameColor": "#c8ccd2",
+          "metalColor": "#c8ccd2"
+        }
+      },
+      {
+        "id": "rose-gold",
+        "label": {
+          "ru": "Розовое золото",
+          "en": "Rose gold",
+          "kk": "Раушан алтын"
+        },
+        "swatch": "#c98f7a",
+        "overrides": {
+          "frameColor": "#c98f7a",
+          "metalColor": "#c98f7a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "dombra",
+    "hidden": true,
+    "sku": "KR-OP-002",
+    "name": "Dombra",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "unisex",
+    "price": 24000,
+    "description": {
+      "ru": "Овальная оправа из ацетата с узором «черепаха». Фильтр синего света поможет при работе за экраном.",
+      "en": "Oval acetate frame in tortoise pattern with blue-light filter for screen work.",
+      "kk": "Тасбақа өрнекті сопақ ацетат жақтау. Экранмен жұмыс істеуге арналған көк жарық сүзгісі."
+    },
+    "tags": [
+      "blue-light",
+      "new"
+    ],
+    "spec": {
+      "shape": "oval",
+      "material": "acetate",
+      "lensWidth": 50,
+      "lensHeight": 40,
+      "bridgeWidth": 18,
+      "templeLength": 140,
+      "rimThickness": 5,
+      "frameDepth": 5,
+      "pattern": "tortoise",
+      "frameColor": "#6b4424",
+      "frameColor2": "#3a2414",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 4
+    },
+    "variants": [
+      {
+        "id": "havana",
+        "label": {
+          "ru": "Гавана (черепаха)",
+          "en": "Havana tortoise",
+          "kk": "Гавана (тасбақа)"
+        },
+        "swatch": [
+          "#6b4424",
+          "#3a2414"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {
+          "pattern": "solid",
+          "frameColor": "#1d1e20"
+        }
+      },
+      {
+        "id": "grey-crystal",
+        "label": {
+          "ru": "Серый кристалл",
+          "en": "Grey crystal",
+          "kk": "Сұр кристалл"
+        },
+        "swatch": "#8a9099",
+        "overrides": {
+          "pattern": "crystal",
+          "frameColor": "#8a9099"
+        }
+      }
+    ]
+  },
+  {
+    "id": "nomad",
+    "hidden": true,
+    "sku": "KR-OP-003",
+    "name": "Nomad",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "male",
+    "price": 18500,
+    "description": {
+      "ru": "Безоправные прямоугольные очки из металла. Минимализм и лёгкость — почти незаметны на лице.",
+      "en": "Rimless rectangular glasses in metal. Minimal and light, almost invisible on the face.",
+      "kk": "Металдан жасалған жақтаусыз тікбұрышты көзілдірік. Минимализм және жеңілдік — бетте дерлік байқалмайды."
+    },
+    "tags": [
+      "new"
+    ],
+    "spec": {
+      "shape": "rectangle",
+      "material": "rimless",
+      "lensWidth": 52,
+      "lensHeight": 40,
+      "bridgeWidth": 17,
+      "templeLength": 140,
+      "rimThickness": 1,
+      "frameDepth": 1.2,
+      "pattern": "solid",
+      "frameColor": "#4a4d52",
+      "metalColor": "#4a4d52",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 3,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "gunmetal",
+        "label": {
+          "ru": "Графит",
+          "en": "Gunmetal",
+          "kk": "Графит"
+        },
+        "swatch": "#4a4d52",
+        "overrides": {}
+      },
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро",
+          "en": "Silver",
+          "kk": "Күміс"
+        },
+        "swatch": "#c8ccd2",
+        "overrides": {
+          "frameColor": "#c8ccd2",
+          "metalColor": "#c8ccd2"
+        }
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {
+          "frameColor": "#1d1e20",
+          "metalColor": "#1d1e20"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kapchagay",
+    "hidden": true,
+    "sku": "KR-OP-004",
+    "name": "Kapchagay",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "male",
+    "price": 31000,
+    "description": {
+      "ru": "Квадратная оправа из ацетата с фильтром синего света. Строгая форма для офиса и долгих часов за компьютером.",
+      "en": "Square acetate frame with a blue-light filter. A sharp shape for the office and long hours at the computer.",
+      "kk": "Көк жарық сүзгісі бар шаршы ацетат жақтау. Кеңсеге және компьютер алдында ұзақ отыруға арналған қатаң пішін."
+    },
+    "tags": [
+      "blue-light",
+      "new"
+    ],
+    "spec": {
+      "shape": "square",
+      "material": "acetate",
+      "lensWidth": 50,
+      "lensHeight": 46,
+      "bridgeWidth": 19,
+      "templeLength": 145,
+      "rimThickness": 5,
+      "frameDepth": 5,
+      "pattern": "solid",
+      "frameColor": "#1d1e20",
+      "metalColor": "#4a4d52",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 5
+    },
+    "variants": [
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {}
+      },
+      {
+        "id": "navy",
+        "label": {
+          "ru": "Тёмно-синий",
+          "en": "Navy",
+          "kk": "Күлгін көк"
+        },
+        "swatch": "#1f2d4a",
+        "overrides": {
+          "frameColor": "#1f2d4a"
+        }
+      },
+      {
+        "id": "burgundy",
+        "label": {
+          "ru": "Бордо",
+          "en": "Burgundy",
+          "kk": "Бордо"
+        },
+        "swatch": "#6e1f2a",
+        "overrides": {
+          "frameColor": "#6e1f2a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "zhibek",
+    "hidden": true,
+    "sku": "KR-OP-005",
+    "name": "Zhibek",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "female",
+    "price": 47000,
+    "description": {
+      "ru": "Кошачий глаз из ацетата с шампанским кристаллом. Изящная премиальная модель для повседневных образов.",
+      "en": "Cat-eye acetate in champagne crystal. An elegant premium model for everyday looks.",
+      "kk": "Шампан кристалл түсті мысық көзі ацетат. Күнделікті бейнеге арналған нәзік премиум үлгі."
+    },
+    "tags": [
+      "premium"
+    ],
+    "spec": {
+      "shape": "cat-eye",
+      "material": "acetate",
+      "lensWidth": 52,
+      "lensHeight": 38,
+      "bridgeWidth": 17,
+      "templeLength": 140,
+      "rimThickness": 5,
+      "frameDepth": 5,
+      "pattern": "crystal",
+      "frameColor": "#d9c3a0",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 4
+    },
+    "variants": [
+      {
+        "id": "champagne",
+        "label": {
+          "ru": "Шампань кристалл",
+          "en": "Champagne crystal",
+          "kk": "Шампан кристалл"
+        },
+        "swatch": "#d9c3a0",
+        "overrides": {}
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {
+          "pattern": "solid",
+          "frameColor": "#1d1e20"
+        }
+      },
+      {
+        "id": "rose-crystal",
+        "label": {
+          "ru": "Розовый кристалл",
+          "en": "Rose crystal",
+          "kk": "Раушан кристалл"
+        },
+        "swatch": "#c98f7a",
+        "overrides": {
+          "frameColor": "#c98f7a"
+        }
+      }
+    ]
+  },
+  {
+    "id": "shanyrak",
+    "hidden": true,
+    "sku": "KR-OP-006",
+    "name": "Shanyrak",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "unisex",
+    "price": 26000,
+    "description": {
+      "ru": "Шестиугольная металлическая оправа в серебре. Современная форма для тех, кто выбирает нейтральный стиль.",
+      "en": "Hexagonal metal frame in silver. A modern shape for those who prefer a neutral style.",
+      "kk": "Күміс түсті алтыбұрышты металл жақтау. Бейтарап стильді таңдайтындарға арналған заманауи пішін."
+    },
+    "tags": [],
+    "spec": {
+      "shape": "hexagon",
+      "material": "metal",
+      "lensWidth": 49,
+      "lensHeight": 42,
+      "bridgeWidth": 18,
+      "templeLength": 140,
+      "rimThickness": 1.2,
+      "frameDepth": 1.6,
+      "pattern": "solid",
+      "frameColor": "#c8ccd2",
+      "metalColor": "#c8ccd2",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 5,
+      "nosePads": true
+    },
+    "variants": [
+      {
+        "id": "silver",
+        "label": {
+          "ru": "Серебро",
+          "en": "Silver",
+          "kk": "Күміс"
+        },
+        "swatch": "#c8ccd2",
+        "overrides": {}
+      },
+      {
+        "id": "gold",
+        "label": {
+          "ru": "Золото",
+          "en": "Gold",
+          "kk": "Алтын"
+        },
+        "swatch": "#c9a45c",
+        "overrides": {
+          "frameColor": "#c9a45c",
+          "metalColor": "#c9a45c"
+        }
+      },
+      {
+        "id": "gunmetal",
+        "label": {
+          "ru": "Графит",
+          "en": "Gunmetal",
+          "kk": "Графит"
+        },
+        "swatch": "#4a4d52",
+        "overrides": {
+          "frameColor": "#4a4d52",
+          "metalColor": "#4a4d52"
+        }
+      }
+    ]
+  },
+  {
+    "id": "samal",
+    "hidden": true,
+    "sku": "KR-OP-007",
+    "name": "Samal",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "male",
+    "price": 33500,
+    "description": {
+      "ru": "Браулайн с верхней полосой из ацетата и металлическим нижним ободком. Прозрачные линзы с фильтром синего света.",
+      "en": "Browline with an acetate top bar and metal lower rim. Clear lenses with a blue-light filter.",
+      "kk": "Жоғарғы жолағы ацетаттан, төменгі жиегі металдан браулайн. Мөлдір линзалар көк жарық сүзгісімен."
+    },
+    "tags": [
+      "blue-light"
+    ],
+    "spec": {
+      "shape": "browline",
+      "material": "browline",
+      "lensWidth": 51,
+      "lensHeight": 40,
+      "bridgeWidth": 19,
+      "templeLength": 145,
+      "rimThickness": 4.5,
+      "frameDepth": 5,
+      "pattern": "solid",
+      "frameColor": "#2a1f18",
+      "frameColor2": "#c9a45c",
+      "metalColor": "#c9a45c",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 5
+    },
+    "variants": [
+      {
+        "id": "espresso-gold",
+        "label": {
+          "ru": "Эспрессо / золото",
+          "en": "Espresso / gold",
+          "kk": "Эспрессо / алтын"
+        },
+        "swatch": [
+          "#2a1f18",
+          "#c9a45c"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "black-silver",
+        "label": {
+          "ru": "Чёрный / серебро",
+          "en": "Black / silver",
+          "kk": "Қара / күміс"
+        },
+        "swatch": [
+          "#1d1e20",
+          "#c8ccd2"
+        ],
+        "overrides": {
+          "frameColor": "#1d1e20",
+          "frameColor2": "#c8ccd2",
+          "metalColor": "#c8ccd2"
+        }
+      },
+      {
+        "id": "navy-gunmetal",
+        "label": {
+          "ru": "Синий / графит",
+          "en": "Navy / gunmetal",
+          "kk": "Көк / графит"
+        },
+        "swatch": [
+          "#1f2d4a",
+          "#4a4d52"
+        ],
+        "overrides": {
+          "frameColor": "#1f2d4a",
+          "frameColor2": "#4a4d52",
+          "metalColor": "#4a4d52"
+        }
+      }
+    ]
+  },
+  {
+    "id": "kazyna",
+    "hidden": true,
+    "sku": "KR-OP-008",
+    "name": "Kazyna",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "female",
+    "price": 61000,
+    "description": {
+      "ru": "Очки-бабочка с градиентом бордо. Яркий акцент для женского образа с прозрачными линзами.",
+      "en": "Butterfly frame in a burgundy gradient. A bold accent for a feminine look, with clear lenses.",
+      "kk": "Бордо градиентті көбелек пішінді көзілдірік. Әйелдік бейнеге арналған жарқын акцент, мөлдір линзалар."
+    },
+    "tags": [
+      "new",
+      "premium"
+    ],
+    "spec": {
+      "shape": "butterfly",
+      "material": "acetate",
+      "lensWidth": 55,
+      "lensHeight": 42,
+      "bridgeWidth": 16,
+      "templeLength": 140,
+      "rimThickness": 5.5,
+      "frameDepth": 5.5,
+      "pattern": "gradient",
+      "frameColor": "#8a4b5a",
+      "frameColor2": "#3d1d26",
+      "metalColor": "#c98f7a",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 6
+    },
+    "variants": [
+      {
+        "id": "burgundy-gradient",
+        "label": {
+          "ru": "Бордо градиент",
+          "en": "Burgundy gradient",
+          "kk": "Бордо градиент"
+        },
+        "swatch": [
+          "#8a4b5a",
+          "#3d1d26"
+        ],
+        "overrides": {}
+      },
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {
+          "pattern": "solid",
+          "frameColor": "#1d1e20",
+          "metalColor": "#c9a45c"
+        }
+      },
+      {
+        "id": "havana",
+        "label": {
+          "ru": "Гавана (черепаха)",
+          "en": "Havana tortoise",
+          "kk": "Гавана (тасбақа)"
+        },
+        "swatch": [
+          "#6b4424",
+          "#3a2414"
+        ],
+        "overrides": {
+          "pattern": "tortoise",
+          "frameColor": "#6b4424",
+          "frameColor2": "#3a2414",
+          "metalColor": "#c9a45c"
+        }
+      }
+    ]
+  },
+  {
+    "id": "tarbagatai",
+    "hidden": true,
+    "sku": "KR-OP-009",
+    "name": "Tarbagatai",
+    "brand": "KorAI",
+    "category": "optical",
+    "gender": "unisex",
+    "price": 29000,
+    "description": {
+      "ru": "Классические вайфареры из чёрного ацетата с заклёпками и фильтром синего света. Универсальная модель на каждый день.",
+      "en": "Classic black acetate wayfarers with rivets and a blue-light filter. A versatile everyday model.",
+      "kk": "Заклёпкалы, қара ацетаттан жасалған классикалық вайфарер, көк жарық сүзгісі бар. Күнделікті киюге арналған әмбебап үлгі."
+    },
+    "tags": [
+      "blue-light",
+      "bestseller"
+    ],
+    "spec": {
+      "shape": "wayfarer",
+      "material": "acetate",
+      "lensWidth": 52,
+      "lensHeight": 40,
+      "bridgeWidth": 20,
+      "templeLength": 145,
+      "rimThickness": 6,
+      "frameDepth": 5.5,
+      "pattern": "solid",
+      "frameColor": "#1d1e20",
+      "metalColor": "#c8ccd2",
+      "lens": {
+        "type": "clear",
+        "color": "#f2f6ff",
+        "opacity": 0.08
+      },
+      "wrapAngle": 4,
+      "rivets": true
+    },
+    "variants": [
+      {
+        "id": "black",
+        "label": {
+          "ru": "Чёрный",
+          "en": "Black",
+          "kk": "Қара"
+        },
+        "swatch": "#1d1e20",
+        "overrides": {}
+      },
+      {
+        "id": "havana",
+        "label": {
+          "ru": "Гавана (черепаха)",
+          "en": "Havana tortoise",
+          "kk": "Гавана (тасбақа)"
+        },
+        "swatch": [
+          "#6b4424",
+          "#3a2414"
+        ],
+        "overrides": {
+          "pattern": "tortoise",
+          "frameColor": "#6b4424",
+          "frameColor2": "#3a2414"
+        }
+      },
+      {
+        "id": "grey-crystal",
+        "label": {
+          "ru": "Серый кристалл",
+          "en": "Grey crystal",
+          "kk": "Сұр кристалл"
+        },
+        "swatch": "#8a9099",
+        "overrides": {
+          "pattern": "crystal",
+          "frameColor": "#8a9099"
+        }
+      }
+    ]
+  },
+  {
+    "id": "celine-triomphe-oval",
+    "hidden": true,
+    "sku": "CL40235U-01A",
+    "name": "Triomphe Oval",
+    "brand": "Celine",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 235000,
+    "description": {
+      "ru": "Овальные металлические солнцезащитные очки в матовом чёрном цвете: тонкий ободок, высокий мостик и регулируемые носоупоры. Широкие плоские дужки с рельефной эмблемой у шарнира и глянцевыми ацетатными наконечниками. Тёмно-серые линзы категории 3, размер 54□18-135.",
+      "en": "Oval metal sunglasses in matte black: slim rims, a high bridge and adjustable nose pads. Wide flat temples with a raised emblem by the hinge and glossy acetate tips. Dark grey category 3 lenses, size 54□18-135.",
+      "kk": "Күңгірт қара түсті сопақ металл күннен қорғайтын көзілдірік: жұқа жиек, биік көпір және реттелетін мұрын жастықшалары. Топсаның жанында бедерлі эмблемасы бар кең жалпақ саптар және жылтыр ацетат ұштары. 3-санатты қою сұр линзалар, өлшемі 54□18-135."
+    },
+    "tags": [
+      "new",
+      "premium"
+    ],
+    "spec": {
+      "shape": "oval",
+      "material": "metal",
+      "lensWidth": 54,
+      "lensHeight": 45,
+      "bridgeWidth": 18,
+      "templeLength": 135,
+      "rimThickness": 1,
+      "frameDepth": 2.5,
+      "pattern": "solid",
+      "frameColor": "#1d1d1f",
+      "metalColor": "#1d1d1f",
+      "templeColor": "#1d1d1f",
+      "lens": {
+        "type": "tinted",
+        "color": "#2f3133",
+        "opacity": 0.85
+      },
+      "wrapAngle": 4,
+      "nosePads": true,
+      "pantoTilt": 8,
+      "hingeHeight": 0.5,
+      "templeMaterial": "metal",
+      "templeHeight": 12.6,
+      "templeBendAt": 0.59,
+      "templeDrop": 49
+    },
+    "variants": [
+      {
+        "id": "matte-black",
+        "label": {
+          "ru": "Матовый чёрный / тёмно-серый",
+          "en": "Matte black / dark grey",
+          "kk": "Күңгірт қара / қою сұр"
+        },
+        "swatch": [
+          "#1d1d1f",
+          "#2f3133"
+        ],
+        "overrides": {}
+      }
+    ],
+    "modelUrl": "./models/frames/celine-cl40235u.glb"
+  },
+  {
+    "id": "police-panto-havana",
+    "sku": "POLICE-0722",
+    "name": "Panto Havana",
+    "brand": "Police",
+    "category": "sun",
+    "gender": "unisex",
+    "price": 99000,
+    "description": {
+      "ru": "Солнцезащитные очки из глянцевого ацетата тёмной гаваны с янтарными пятнами: форма панто, мост-замочная скважина, прозрачные носоупоры. Светлые золотистые заклёпки-стрелки, планка POLICE на мосту и кольцо-наконечник на широкой дужке. Зелёные линзы.",
+      "en": "Sunglasses in polished dark havana acetate with amber patches: a panto shape, a keyhole bridge and clear nose pads. Pale gold arrow rivets, a POLICE bar on top of the bridge and a pointed ring on the wide temple. Green lenses.",
+      "kk": "Кәріптас дақтары бар жылтыр күңгірт гавана ацетатынан жасалған күннен қорғайтын көзілдірік: панто пішіні, кілт тесігі тәрізді көпір, мөлдір мұрын тіректері. Ашық алтын түсті жебе тойтармалар, көпірдегі POLICE тақташасы және жалпақ құлақшадағы үшкір сақина. Жасыл линзалар."
+    },
+    "tags": [
+      "new"
+    ],
+    "spec": {
+      "shape": "round",
+      "material": "acetate",
+      "lensWidth": 45,
+      "lensHeight": 38,
+      "bridgeWidth": 19,
+      "templeLength": 130,
+      "rimThickness": 3.6,
+      "frameDepth": 4,
+      "pattern": "tortoise",
+      "frameColor": "#1a1412",
+      "frameColor2": "#8a6028",
+      "metalColor": "#c9b48f",
+      "templeColor": "#1a1412",
+      "lens": {
+        "type": "tinted",
+        "color": "#35382b",
+        "opacity": 0.86
+      },
+      "wrapAngle": 3,
+      "rivets": true,
+      "pantoTilt": 7,
+      "templeHeight": 8.8,
+      "templeBendAt": 0.68,
+      "templeDrop": 40
+    },
+    "variants": [
+      {
+        "id": "dark-havana",
+        "label": {
+          "ru": "Тёмная гавана / зелёный",
+          "en": "Dark havana / green",
+          "kk": "Күңгірт гавана / жасыл"
+        },
+        "swatch": [
+          "#3a2415",
+          "#3f4633"
+        ],
+        "overrides": {}
+      }
+    ],
+    "modelUrl": "./models/frames/police-panto-havana.glb"
+  }
+]

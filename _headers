@@ -1,0 +1,23 @@
+# Netlify headers for drag-and-drop deploys (mirrors netlify.toml).
+# Compression is done by the CDN (brotli / gzip on request); the wasm only needs application/wasm (below) so it
+# compiles while streaming: 14.7 MB raw -> ~2.8 MB brotli. Check: curl -sI -H "Accept-Encoding: br" <site>/mediapipe/vision_wasm_internal.wasm
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/models/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/mediapipe/*
+  Cache-Control: public, max-age=86400, must-revalidate
+/icons/*
+  Cache-Control: public, max-age=86400
+/catalog.json
+  Cache-Control: no-cache
+/store.json
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/manifest.webmanifest
+  Cache-Control: no-cache
+/*.wasm
+  Content-Type: application/wasm
+/*
+  Permissions-Policy: camera=(self)
